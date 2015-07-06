@@ -20,9 +20,13 @@ Being dhus user,
 su – dhus  
 Run installation script from [DHuS_directory] directory:  
 cd [DHuS_directory]  
-./dhus-software-0.4.3-5-1-distribution.shar  
+./dhus-software-0.4.3-5-2-distribution.shar  
 Confirm [DHuS_directory]  installation directory and let the script install the package.  
 ***
 
 After few minutes the following directories and files will be created:
 [DHuS_directory]/etc, [DHuS_directory]/lib, [DHuS_directory]/start.sh, [DHuS_directory]/stop.sh,[DHuS_directory]/restart.sh , [DHuS_directory]/etc/dhus.xml, [DHuS_directory]/etc/log4j2.xml.
+
+***
+Modify 
+[DHuS_directory]/start.sh, [DHuS_directory]/etc/log4j2.xml,[DHuS_directory]/etc/dhus.xml according the configuration needs.
