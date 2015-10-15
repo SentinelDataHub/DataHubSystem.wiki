@@ -22,9 +22,7 @@ We suggest to copy the settings.xml file in your maven local repository:
             <mirror>
 				<id>osf-releases</id>
                 <mirrorOf>*</mirrorOf>
-                <url>
-https://copernicus.serco.eu/repository/nexus/content/repositories/public-releases-repository/
-                </url>
+                <url>https://copernicus.serco.eu/repository/nexus/content/repositories/public-releases-repository/</url>
             </mirror>
 		</mirrors>
 </settings>
