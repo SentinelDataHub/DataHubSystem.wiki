@@ -10,8 +10,8 @@ Being dhus, create the installation directory [DHuS_directory]
 
 mkdir [DHuS_directory]   
 Create the mandatory directories: 
-    mkdir -p [DHuS_directory]/data-local
- 
+
+    mkdir -p [DHuS_directory]/data-local 
     mkdir -p [DHuS_directory]/var/
 
     mkdir -p [DHuS_directory]/var/incoming 
