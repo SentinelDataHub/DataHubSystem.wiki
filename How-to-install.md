@@ -2,7 +2,7 @@
 ## First time installation
 ### Add dhus users and group
 Being root create the dhus user account and user private group   
-useradd -r -s /bin/bash dhus 
+`useradd -r -s /bin/bash dhus` 
 The -r switch allow adding it as system user, not obliged to comply with normal policies (such as password expiry period, for example).
 ### Installation of package
 Being dhus, create the installation directory [DHuS_directory] 
