@@ -17,6 +17,7 @@ Create the mandatory directories:
     mkdir –p [DHuS_directory]/logs 
 
 In case root is used, ensure that the following directories are all owned by dhus user:
+
 `chown -R dhus:dhus [DHuS_directory]  [DHuS_directory]/data-local [DHuS_directory]/var [DHuS_directory]/var/incoming`
 
 Being dhus user,   
@@ -24,7 +25,9 @@ Being dhus user,
 
 Run installation script from [DHuS_directory] directory:  
 `cd [DHuS_directory]`
+
 `./dhus-software-0.4.3-5-2-distribution.shar`
+
 Confirm [DHuS_directory]  installation directory and let the script install the package.  
 ***
 
