@@ -8,7 +8,7 @@ The -r switch allow adding it as system user, not obliged to comply with normal 
 ### Installation of package
 Being dhus, create the installation directory [DHuS_directory] 
 
-mkdir [DHuS_directory]   
+`mkdir [DHuS_directory]`   
 Create the mandatory directories: 
 
     mkdir -p [DHuS_directory]/data-local 
@@ -21,6 +21,7 @@ In case root is used, ensure that the following directories are all owned by dhu
 
 Being dhus user,   
 `su – dhus`
+
 Run installation script from [DHuS_directory] directory:  
 `cd [DHuS_directory]`
 `./dhus-software-0.4.3-5-2-distribution.shar`
