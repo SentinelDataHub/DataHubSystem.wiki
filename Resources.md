@@ -1,1 +1,0 @@
-A basic userguide is available at https://scihub.esa.int/userguide/
